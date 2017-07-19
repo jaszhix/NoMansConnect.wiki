@@ -1,10 +1,10 @@
 **My username reset to Explorer.**
 
-This could be caused by editing ```settings.json``` in C:/Users/<you>/AppData/Roaming/NoMansConnect while the app is open. If this happens, close the app, and edit the ```username``` property in the settings JSON file. Make sure which ever editor you used to do this is closed before relaunching NMC.
+This could be caused by editing ```settings.json``` in C:/Users/-you-/AppData/Roaming/NoMansConnect while the app is open. If this happens, close the app, and edit the ```username``` property in the settings JSON file. Make sure which ever editor you used to do this is closed before relaunching NMC.
 
 **I upgraded to 0.3.1 and my locations are not uploading/updating.**
 
-Try clearing the contents of C:/Users/<you>/AppData/Roaming/NoMansConnect, and restart the app. Your locations will be re-downloaded from the server as you scroll through shared locations.
+Try clearing the contents of C:/Users/-you-/AppData/Roaming/NoMansConnect, and restart the app. Your locations will be re-downloaded from the server as you scroll through shared locations.
 
 **My explored locations don't have screenshots automatically.**
 

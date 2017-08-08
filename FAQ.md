@@ -30,6 +30,10 @@ Make sure you are running the app in administrator mode. This is the only featur
 
 After upgrading to 0.9.0 you may need to clear your remote cache. This option can be found in the tool menu in the top navigation.
 
+**I teleported to a location and my game is crashing.**
+
+Some locations are uploaded by users using certain mods that create non-standard location data, and other users using that location data without the mods can brick their game. Provided people specify their NMS install path, a list of mods will be attached to locations for avoiding this. If this happens, teleporting to a known working location usually fixes it.
+
 **Things that connect to remote servers are scary!**
 
 Only data needed to fulfill the functionality of the app is sent to the NMS Connect API. It is contacting neuropuff.com. 

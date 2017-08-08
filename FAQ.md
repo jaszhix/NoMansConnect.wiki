@@ -32,7 +32,7 @@ After upgrading to 0.9.0 you may need to clear your remote cache. This option ca
 
 **I teleported to a location and my game is crashing.**
 
-Some locations are uploaded by users using certain mods that create non-standard location data, and other users using that location data without the mods can brick their game. Provided people specify their NMS install path, a list of mods will be attached to locations for avoiding this. If this happens, teleporting to a known working location usually fixes it.
+Some locations are uploaded by users using certain mods that create non-standard location data, and other users using that location data without the mods can brick their game. Provided people specify their NMS install path, a list of mods will be attached to locations in order to prevent this. If this happens, teleporting to a known working location usually fixes it.
 
 **Things that connect to remote servers are scary!**
 

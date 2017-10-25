@@ -1,3 +1,7 @@
+**I can't teleport and locations won't sync.**
+
+This was fixed in v0.19.0. Please make sure you are using the latest version.
+
 **My username reset to Explorer.**
 
 This could be caused by editing ```settings.json``` in C:/Users/-you-/AppData/Roaming/NoMansConnect while the app is open. If this happens, close the app, and edit the ```username``` property in the settings JSON file. Make sure which ever editor you used to do this is closed before relaunching NMC.

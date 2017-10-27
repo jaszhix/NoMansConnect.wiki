@@ -1,6 +1,6 @@
 **I started up the game, teleported to a location, and it didn't update my save file.**
 
-Since v0.18.0, NMC selects the last modified save file regardless of difficulty mode. You may want to make sure the file you want modified is saved before using NMC (e.g. entering and exiting your ship will do this). A fix for this will be looked at in a future release.
+Since v0.18.0, NMC selects the last modified save file regardless of difficulty mode. You may want to make sure the file you want modified is saved before using NMC (e.g. entering and exiting your ship will do this). A fix for this will be looked at in a future release. The difficulty mode selection from the app will still be reflected in locations that are uploaded.
 
 **How do I upload screenshots manually?**
 

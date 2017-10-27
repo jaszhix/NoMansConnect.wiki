@@ -1,3 +1,11 @@
+**I started up the game, teleported to a location, and it didn't update my save file.**
+
+Since v0.18.0, NMC selects the last modified save file regardless of difficulty mode. You may want to make sure the file you want modified is saved before using NMC (e.g. entering and exiting your ship will do this). A fix for this will be looked at in a future release.
+
+**How do I upload screenshots manually?**
+
+On the stored location list, click a location you have uploaded. Click the ellipsis (...) menu on the top left corner of the location box on the bottom right corner of the app window. You should see an "Upload Screenshot option".
+
 **I can't teleport and locations won't sync.**
 
 This was fixed in v0.19.0. Please make sure you are using the latest version.

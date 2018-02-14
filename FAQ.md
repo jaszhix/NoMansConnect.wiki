@@ -1,3 +1,7 @@
+**Does this application need to be open in order to sync coordinates in real time while playing?**
+
+Yes.
+
 **How do I clear the location cache?**
 
 Go to the tool menu and click "Reset Remote Cache".

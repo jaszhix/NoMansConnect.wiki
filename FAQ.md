@@ -12,7 +12,7 @@ Since v0.18.0, NMC selects the last modified save file regardless of difficulty 
 
 **How do I upload screenshots manually?**
 
-On the stored location list, click a location you have uploaded. Click the ellipsis (...) menu on the top left corner of the location box on the bottom right corner of the app window. You should see an "Upload Screenshot" option.
+On the stored location list, click a location you have uploaded. Click the ellipsis (...) menu on the top left corner of the location box on the bottom left corner of the app window. You should see an "Upload Screenshot" option.
 
 **I can't teleport and locations won't sync.**
 

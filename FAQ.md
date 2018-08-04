@@ -76,4 +76,4 @@ Only data needed to fulfill the functionality of the app is sent to the NMS Conn
 
 **Is there any other documentation on how to use this application?**
 
-I often go into more detail on how to use new features in the [changelog](https://github.com/jaszhix/NoMansConnect/blob/master/CHANGELOG.md). I attempt to organize it here when I have time, but it is a good idea to skim if you are wanting to learn more about the app and how it works.
+I often go into more detail on how to use new features in the [changelog](https://github.com/jaszhix/NoMansConnect/blob/master/CHANGELOG.md). I attempt to organize it here when I have time, but it is a good idea to skim it if you are wanting to learn more about the app and how it works.

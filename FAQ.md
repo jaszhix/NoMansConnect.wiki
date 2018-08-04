@@ -12,7 +12,7 @@ The transition to NMS 1.5 broke this feature. Its not being removed yet though a
 
 **I didn't receive a recovery email. I am locked out of my account!**
 
-Just wait. Mailgun likes to throttle me because I don't pay for it.
+Just wait. Mailgun likes to throttle the app because I don't pay for it.
 
 **Does this application need to be open in order to sync coordinates in real time while playing?**
 

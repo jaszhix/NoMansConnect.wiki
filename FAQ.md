@@ -8,7 +8,7 @@ To use, drag a rectangle over the region you would like to zoom in on. Press the
 
 **I imported a base and it has gone very wrong. It looks upside down, or sideways even!**
 
-The transition to NMS 1.5 broke this feature. Its not being removed yet though as it still can re-import bases built in the location they're being imported into. If you do have a mishap here, and if you originally had a 1.5 base in that location, it can still be restored with this tool. Base restoration should be used as a backup tool only, not a migration one. A warning prompt will be shown in the next version.
+The transition to NMS 1.5 broke this feature. Its not being removed yet though as it still can re-import bases built in the location they're being imported into. If you do have a mishap here, and if you originally had a 1.5 base in that location, it can still be restored with this tool - if it is saved in NMC. Base restoration should be used as a backup tool only, not a migration one. A warning prompt will be shown in the next version.
 
 **Does this application need to be open in order to sync coordinates in real time while playing?**
 

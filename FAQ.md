@@ -2,6 +2,10 @@
 
 No. In the future I may make API changes that break things on older clients, and the only way to be sure this isn't an issue is by using the latest version. It also makes development easier for me because I have to worry less about data migrations and users filling the database with deprecated junk.
 
+**How do I zoom on the 2D map?**
+
+To use, drag a rectangle over the region you would like to zoom in on. Press the right mouse button to zoom out.
+
 **Does this application need to be open in order to sync coordinates in real time while playing?**
 
 Yes.

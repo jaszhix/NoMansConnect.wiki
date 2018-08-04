@@ -10,6 +10,10 @@ To use, drag a rectangle over the region you would like to zoom in on. Press the
 
 The transition to NMS 1.5 broke this feature. Its not being removed yet though as it still can re-import bases built in the location they're being imported into. If you do have a mishap here, and if you originally had a 1.5 base in that location, it can still be restored with this tool - if it is saved in NMC. Base restoration should be used as a backup tool only, not a migration one. A warning prompt will be shown in the next version.
 
+**I didn't receive a recovery email. I am locked out of my account!**
+
+Just wait. Mailgun likes to throttle me because I don't pay for it.
+
 **Does this application need to be open in order to sync coordinates in real time while playing?**
 
 Yes.

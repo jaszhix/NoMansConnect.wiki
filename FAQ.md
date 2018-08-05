@@ -58,10 +58,6 @@ This feature only works when NMS is in borderless mode.
 
 Due to API changes, you must be on version 0.6.0+ to modify your locations.
 
-**I can't teleport to stored locations.**
-
-Make sure you are running the app in administrator mode. This is the only feature of the app requiring it until I replace nmssavetool and encrypt the saves natively.
-
 **I can't download any new locations.**
 
 After upgrading to 0.9.0 you may need to clear your remote cache. This option can be found in the tool menu in the top navigation.

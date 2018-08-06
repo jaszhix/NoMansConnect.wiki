@@ -8,7 +8,7 @@ To use, drag a rectangle over the region you would like to zoom in on. Press the
 
 **How do add my friends on NMC?**
 
-First find a location that belongs to them in the remote location list on the right side of the UI - you may need to search for their username. Then select the numbered badge to the right of their username in the location box. Their profile will appear. Click "Send friend request". After they accept it, a randomly selected colored dot will appear for them in the map legend. This also adds them to the friends filter when enabled in the remote locations dropdown list.
+First, find a location that belongs to them in the remote location list on the right side of the UI - you may need to search for their username. Then select the numbered badge to the right of their username in the location box. Their profile will appear. Click "Send friend request". After they accept it, a randomly selected colored dot will appear for them in the map legend. This also adds them to the friends filter when enabled in the remote locations dropdown list.
 
 **I imported a base and it has gone very wrong. It looks upside down, or sideways even!**
 

@@ -6,7 +6,7 @@ No. In the future I may make API changes that break things on older clients, and
 
 To use, drag a rectangle over the region you would like to zoom in on. Press the right mouse button to zoom out.
 
-**How do add my friends on NMC?**
+**How do I add my friends on NMC?**
 
 First, find a location that belongs to them in the remote location list on the right side of the UI - you may need to search for their username. Then select the numbered badge to the right of their username in the location box. Their profile will appear. Click "Send Friend Request". After they accept it, a randomly selected colored dot will appear for them in the map legend. This also adds them to the friends filter when enabled in the remote locations dropdown list.
 

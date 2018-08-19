@@ -1,4 +1,4 @@
-**I am not seeing locations update in the recent locations column.**
+**I am not seeing locations update in the recent locations column, and other weird things are happening after 1.5.0.**
 
 This can be fixed by completely deleting all of the contents of AppData/Roaming/NoMansConnect on Windows or ~/.config/NoMansConnect on Linux. 
 

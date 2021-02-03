@@ -1,3 +1,7 @@
+**I am using No Man's Sky from Xbox Game Pass for PC, and NMC is not finding my save file.**
+
+Due to the way system permissions are set for XGP game data, this version of NMS is currently unsupported.
+
 **I am not seeing locations update in the recent locations column, and other weird things are happening after 1.5.0.**
 
 Try deleting all of the contents of AppData/Roaming/NoMansConnect on Windows or ~/.config/NoMansConnect on Linux. 
